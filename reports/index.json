@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261201-171903-vwl7",
+      "title": "R Ó N Î N",
+      "commanders": [
+        "R Ó N Î N"
+      ],
+      "guild": {
+        "id": "8F4FBBD0-E8BE-4CA2-80A4-9ADF1BF6071D",
+        "name": "Ken Sei",
+        "tag": "RYU"
+      },
+      "dateStart": "2026-12-01T23:19:03.000Z",
+      "dateEnd": "2026-12-02T00:04:07.655Z",
+      "dateLabel": "12/1/2026, 5:19:03 PM - 12/1/2026, 6:04:07 PM",
+      "url": "https://mayevergreen.github.io/DPSLOGS/?report=20261201-171903-vwl7",
+      "publishedBy": "MayEvergreen",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 43,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 2,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 22
+      }
+    },
+    {
       "id": "20261130-173615-johs",
       "title": "Rath Curseholder",
       "commanders": [
