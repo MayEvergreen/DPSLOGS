@@ -5,9 +5,43 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.25.2"
   },
   "entries": [
+    {
+      "id": "20261204-172418-h41u",
+      "title": "Hælga Jorgensdottir",
+      "commanders": [
+        "Hælga Jorgensdottir"
+      ],
+      "guild": {
+        "id": "378A1947-BBB4-EF11-8465-02315AB41281",
+        "name": "Quagganic Order Of The Sacred",
+        "tag": "YEET"
+      },
+      "dateStart": "2026-12-04T23:24:18.000Z",
+      "dateEnd": "2026-12-05T00:08:49.381Z",
+      "dateLabel": "12/4/2026, 5:24:18 PM - 12/4/2026, 6:08:49 PM",
+      "url": "https://mayevergreen.github.io/DPSLOGS/?report=20261204-172418-h41u",
+      "publishedBy": "MayEvergreen",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 6,
+            "color": "#ffffff"
+          },
+          {
+            "name": "World vs World",
+            "value": 3,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 19
+      }
+    },
     {
       "id": "20261203-174205-irvu",
       "title": "May Evergreen",
