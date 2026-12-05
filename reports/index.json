@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261204-201455-xsiv",
+      "title": "R Ó N Î N",
+      "commanders": [
+        "R Ó N Î N"
+      ],
+      "guild": {
+        "id": "8F4FBBD0-E8BE-4CA2-80A4-9ADF1BF6071D",
+        "name": "Ken Sei",
+        "tag": "RYU"
+      },
+      "dateStart": "2026-12-05T02:14:55.000Z",
+      "dateEnd": "2026-12-05T04:01:15.607Z",
+      "dateLabel": "12/4/2026, 8:14:55 PM - 12/4/2026, 10:01:15 PM",
+      "url": "https://mayevergreen.github.io/DPSLOGS/?report=20261204-201455-xsiv",
+      "publishedBy": "MayEvergreen",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 42,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 27,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261204-201455-66fk",
       "title": "R Ó N Î N",
       "commanders": [
