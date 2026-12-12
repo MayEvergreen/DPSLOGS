@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261211-165401-kfbs",
+      "title": "Hælga Jorgensdottir, Rei Oogamí",
+      "commanders": [
+        "Hælga Jorgensdottir",
+        "Rei Oogamí"
+      ],
+      "guild": {
+        "id": "378A1947-BBB4-EF11-8465-02315AB41281",
+        "name": "Quagganic Order Of The Sacred",
+        "tag": "YEET"
+      },
+      "dateStart": "2026-12-11T22:54:01.000Z",
+      "dateEnd": "2026-12-12T00:23:38.314Z",
+      "dateLabel": "12/11/2026, 4:54:01 PM - 12/11/2026, 6:23:38 PM",
+      "url": "https://mayevergreen.github.io/DPSLOGS/?report=20261211-165401-kfbs",
+      "publishedBy": "MayEvergreen",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 22,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 5,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 4
+      }
+    },
+    {
       "id": "20261210-173854-9bki",
       "title": "May Evergreen",
       "commanders": [
