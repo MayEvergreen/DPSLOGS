@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261218-201739-4vf4",
+      "title": "R Ó N Î N",
+      "commanders": [
+        "R Ó N Î N"
+      ],
+      "guild": {
+        "id": "8F4FBBD0-E8BE-4CA2-80A4-9ADF1BF6071D",
+        "name": "Ken Sei",
+        "tag": "RYU"
+      },
+      "dateStart": "2026-12-19T02:17:39.000Z",
+      "dateEnd": "2026-12-19T03:24:40.255Z",
+      "dateLabel": "12/18/2026, 8:17:39 PM - 12/18/2026, 9:24:40 PM",
+      "url": "https://mayevergreen.github.io/DPSLOGS/?report=20261218-201739-4vf4",
+      "publishedBy": "MayEvergreen",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Red Borderlands",
+            "value": 22,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 28,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261217-173938-zlrv",
       "title": "May Evergreen",
       "commanders": [
